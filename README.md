@@ -1,6 +1,6 @@
 # 雾山小筑 · Cardputer-Adv 版
 
-作者 **又想** · 联系邮箱 **xinyuexiaoxuan@gmail.com**
+作者 **Qee** · 邮箱 **xinyuexiaoxuan@gmail.com**
 
 《雾山小筑》是一款离线横屏修仙游戏。探索三十六处秘境，角色自动前进、攻击和采草。看准时机放大招，回小筑炼丹、吐纳和突破，再搭配兵器、功法、灵器与宝石挑战强敌。
 
@@ -8,14 +8,14 @@
 
 ## 下载与安装
 
-1. 从 [v0.1.0 测试版](https://github.com/wuqi80/misty-sword-retreat-cardputer-adv/releases/tag/v0.1.0) 下载 `Misty-Sword-Retreat-Cardputer-Adv-v0.1.0-full.bin`。首次刷入会替换设备上的现有固件和分区布局，如需保留原有资料，请先按原固件的方式导出。
+1. 从 [v0.1.1 测试版](https://github.com/wuqi80/misty-sword-retreat-cardputer-adv/releases/tag/v0.1.1) 下载 `Misty-Sword-Retreat-Cardputer-Adv-v0.1.1-full.bin`。首次刷入会替换设备上的现有固件和分区布局，如需保留原有资料，请先按原固件的方式导出。
 2. 将侧边电源开关拨到 **OFF**，按住 **G0**，用支持数据传输的 USB-C 线连接电脑，设备通电后松开 **G0**，进入下载模式。
 3. 在电脑上安装 esptool，查看系统识别出的串口，将命令中的 `PORT` 换成实际串口。合并固件写入 **0x0**。
 
    ```sh
    python -m pip install "esptool==4.13.0"
    python -m serial.tools.list_ports
-   python -m esptool --chip esp32s3 --port PORT --baud 460800 write_flash 0x0 Misty-Sword-Retreat-Cardputer-Adv-v0.1.0-full.bin
+   python -m esptool --chip esp32s3 --port PORT --baud 460800 write_flash 0x0 Misty-Sword-Retreat-Cardputer-Adv-v0.1.1-full.bin
    ```
 
 4. 写入校验完成后重启，按 **Enter** 入山。首次按提示核对日期和时间。游戏离线运行，无需配网或插卡。
